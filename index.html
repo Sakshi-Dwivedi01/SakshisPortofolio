@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sakshi Dwivedi | Software Engineer · Full Stack, Gen AI &amp; Vision Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Sakshi Dwivedi — Software Engineer with 1000+ DSA problems solved and 10 projects across Java Full Stack, Generative AI, Deep Learning, Computer Vision, and App Development."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-ambient" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="top">
+    <nav class="nav-container" aria-label="Primary navigation">
+      <a href="#top" class="brand" aria-label="Sakshi Dwivedi Home">
+        <span class="brand-mark">SD</span>
+        <span class="brand-copy">
+          <span class="brand-name">Sakshi Dwivedi</span>
+          <span class="brand-role">Software &amp; AI Engineer</span>
+        </span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navLinks"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#projects" data-nav="projects">Projects</a>
+        <a href="#skills" data-nav="skills">Skills</a>
+        <a href="#about" data-nav="about">Education</a>
+        <a href="#certifications" data-nav="certifications">Certifications</a>
+        <a href="#contact" data-nav="contact">Contact</a>
+        <button
+          class="theme-toggle"
+          id="themeToggle"
+          type="button"
+          aria-label="Toggle light and dark theme"
+          title="Switch color theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container">
+        <div class="hero-layout">
+          <div class="hero-content">
+            <div class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Open to Software Engineering, Full Stack &amp; AI/ML Roles</span>
+            </div>
+
+            <h1 class="hero-title">
+              Building scalable <span class="gradient-text">Full Stack</span>,
+              <span class="gradient-text">Generative AI</span> &amp; Vision Systems.
+            </h1>
+
+            <p class="hero-description">
+              I'm <strong>Sakshi Dwivedi</strong>, a Computer Science &amp; Engineering undergraduate specializing in AI &amp; Machine Learning. With <strong>1000+ DSA problems solved</strong> and <strong>10 projects</strong> built across Java Full Stack, Generative AI, Deep Learning, Computer Vision, and App Development, I turn complex ideas into reliable software.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">
+                Explore 10 Projects
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M12 5l7 7-7 7"></path>
+                </svg>
+              </a>
+              <a href="#contact" class="btn btn-secondary">Contact Me</a>
+              <div class="social-inline">
+                <a
+                  href="https://www.linkedin.com/in/sakshi-dwivedi-511363303"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="icon-btn"
+                  aria-label="LinkedIn Profile"
+                  title="LinkedIn"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+                  </svg>
+                </a>
+                <a
+                  href="https://github.com/Sakshi-Dwivedi01"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="icon-btn"
+                  aria-label="GitHub Profile"
+                  title="GitHub"
+                >
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"></path>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <aside class="card profile-panel" aria-label="Developer Profile Summary">
+            <div class="panel-header">
+              <span class="panel-dots" aria-hidden="true">
+                <i></i><i></i><i></i>
+              </span>
+              <span class="panel-label">sakshi_dwivedi.profile</span>
+            </div>
+            <dl class="spec-list">
+              <div class="spec-row">
+                <dt>Location</dt>
+                <dd>Prayagraj, India</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Education</dt>
+                <dd>B.Tech CSE (AI &amp; ML) · 8.2 CGPA</dd>
+              </div>
+              <div class="spec-row">
+                <dt>DSA &amp; Algorithms</dt>
+                <dd>1000+ Coding Problems Solved</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Portfolio Scope</dt>
+                <dd>10 Projects · Full Stack, Gen AI, Vision &amp; Apps</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Core Stack</dt>
+                <dd>Java · Spring Boot · Python · TensorFlow · LLMs</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+
+        <div class="stats-grid" aria-label="Key Metrics">
+          <div class="stat-card">
+            <span class="stat-value">10</span>
+            <span class="stat-label">Projects Built</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">1000+</span>
+            <span class="stat-label">DSA Problems Solved</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">8.2</span>
+            <span class="stat-label">B.Tech CGPA (UCER)</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">4</span>
+            <span class="stat-label">Verified Certifications</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section (10 Projects) -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <span class="section-kicker">01 / Engineering Portfolio</span>
+            <h2 class="section-title">10 Projects Showcase</h2>
+            <p class="section-subtitle">
+              Spanning Full Stack Web Engineering, Generative AI &amp; LLM Workflows, Deep Learning Computer Vision, and Application Development.
+            </p>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects by domain">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All (10)</button>
+            <button class="filter-btn" data-filter="genai" role="tab" aria-selected="false">Generative AI (4)</button>
+            <button class="filter-btn" data-filter="vision" role="tab" aria-selected="false">DL &amp; Vision (2)</button>
+            <button class="filter-btn" data-filter="fullstack-app" role="tab" aria-selected="false">Full Stack &amp; Apps (2)</button>
+            <button class="filter-btn" data-filter="ml-java" role="tab" aria-selected="false">ML &amp; Java (2)</button>
+          </div>
+        </div>
+
+        <div class="featured-grid">
+          <!-- 01. Full Stack Food Ordering Website -->
+          <article class="card project-card reveal" data-category="fullstack-app">
+            <div class="project-banner banner-fullstack">
+              <div class="project-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="9" cy="21" r="1"></circle>
+                  <circle cx="20" cy="21" r="1"></circle>
+                  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+              </div>
+              <span class="project-badge">Full Stack Web</span>
+              <span class="project-num">01</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Food Ordering Website</h3>
+              <p class="project-summary">
+                Full-stack online food ordering platform connecting responsive Home, Menu, Cart, and Checkout views with a Java Spring Boot order-processing backend.
+              </p>
+              <ul class="project-bullets">
+                <li>Interactive cart management and form validation with HTML5, CSS3, and JavaScript.</li>
+                <li>Backend order-processing integration built on Java Spring Boot.</li>
+              </ul>
+            </div>
+            <div class="project-footer">
+              <div class="tech-stack">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Java Spring Boot</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn-link project-detail-btn" type="button" data-project="food">
+                  Architecture &amp; Details →
+                </button>
+                <a
+                  href="https://github.com/Sakshi-Dwivedi01/food_ordering_website"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-link secondary-link"
+                >
+                  GitHub Repo ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02. Deep Learning Object Detection -->
+          <article class="card project-card reveal" data-category="vision">
+            <div class="project-banner banner-dl">
+              <div class="project-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 7V5a2 2 0 0 1 2-2h2"></path>
+                  <path d="M17 3h2a2 2 0 0 1 2 2v2"></path>
+                  <path d="M21 17v2a2 2 0 0 1-2 2h-2"></path>
+                  <path d="M7 21H5a2 2 0 0 1-2-2v-2"></path>
+                  <rect x="7" y="7" width="10" height="10" rx="1"></rect>
+                </svg>
+              </div>
+              <span class="project-badge">Deep Learning</span>
+              <span class="project-num">02</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Object Detection System</h3>
+              <p class="project-summary">
+                Deep Learning computer vision pipeline engineered for multi-object localization, bounding-box prediction, and class recognition across visual scenes.
+              </p>
+              <ul class="project-bullets">
+                <li>Automated image preprocessing, normalization, and inference visualization.</li>
+                <li>Modular Python &amp; TensorFlow detection pipeline for repeatable testing.</li>
+              </ul>
+            </div>
+            <div class="project-footer">
+              <div class="tech-stack">
+                <span>Python</span>
+                <span>Deep Learning</span>
+                <span>TensorFlow</span>
+                <span>Computer Vision</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn-link project-detail-btn" type="button" data-project="objectDetection">
+                  Architecture &amp; Details →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03. Smart Fog Vision System -->
+          <article class="card project-card reveal" data-category="vision">
+            <div class="project-banner banner-fog">
+              <div class="project-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+              </div>
+              <span class="project-badge">Computer Vision</span>
+              <span class="project-num">03</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Smart Fog Vision System</h3>
+              <p class="project-summary">
+                Intelligent vision enhancement system that restores scene contrast, edge clarity, and visibility in dense fog and low-visibility conditions.
+              </p>
+              <ul class="project-bullets">
+                <li>Automated dehazing and contrast recovery pipeline for degraded frames.</li>
+                <li>Designed to support safer visual perception under adverse weather.</li>
+              </ul>
+            </div>
+            <div class="project-footer">
+              <div class="tech-stack">
+                <span>Computer Vision</span>
+                <span>Image Processing</span>
+                <span>Python</span>
+                <span>AI / ML</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn-link project-detail-btn" type="button" data-project="fogVision">
+                  Architecture &amp; Details →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04. Twinkle — Alarm App -->
+          <article class="card project-card reveal" data-category="fullstack-app">
+            <div class="project-banner banner-app">
+              <div class="project-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="13" r="8"></circle>
+                  <path d="M12 9v4l2 2"></path>
+                  <path d="M5 3 2 6"></path>
+                  <path d="m22 6-3-3"></path>
+                </svg>
+              </div>
+              <span class="project-badge">Application</span>
+              <span class="project-num">04</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Twinkle — Smart Alarm App</h3>
+              <p class="project-summary">
+                Clean, user-friendly alarm and routine companion application designed for dependable wake-up alerts, recurring schedules, and distraction-free control.
+              </p>
+              <ul class="project-bullets">
+                <li>Intuitive alarm creation, editing, toggle, and recurring schedule flows.</li>
+                <li>Reliable state management and responsive UI feedback.</li>
+              </ul>
+            </div>
+            <div class="project-footer">
+              <div class="tech-stack">
+                <span>App Development</span>
+                <span>UI / UX Design</span>
+                <span>Scheduling Logic</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn-link project-detail-btn" type="button" data-project="twinkle">
+                  Architecture &amp; Details →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05. Gen AI: RAG Document Q&A Assistant -->
+          <article class="card project-card reveal" data-category="genai">
+            <div class="project-banner banner-genai">
+              <div class="project-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l1.9 5.8H20l-4.9 3.6 1.9 5.8L12 14.6 7 18.2l1.9-5.8L4 8.8h6.1z"></path>
+                </svg>
+              </div>
+              <span class="project-badge">Generative AI · RAG</span>
+              <span class="project-num">05</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">DocuMind RAG Knowledge Assistant</h3>
+              <p class="project-summary">
+                Retrieval-Augmented Generation (RAG) assistant that indexes PDFs and technical documents into vector embeddings to answer user queries with grounded context.
+              </p>
+              <ul class="project-bullets">
+                <li>Document chunking, semantic vector search, and prompt-grounded LLM synthesis.</li>
+                <li>Reduces hallucinations by retrieving and citing source passages.</li>
+              </ul>
+            </div>
+            <div class="project-footer">
+              <div class="tech-stack">
+                <span>Python</span>
+                <span>LLMs</span>
+                <span>RAG</span>
+                <span>Embeddings</span>
+                <span>Flask</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn-link project-detail-btn" type="button" data-project="rag">
+                  Architecture &amp; Details →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 06. Gen AI: AI Resume & Interview Copilot -->
+          <article class="card project-card reveal" data-category="genai">
+            <div class="project-banner banner-genai">
+              <div class="project-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="9" y1="15" x2="15" y2="15"></line>
+                </svg>
+              </div>
+              <span class="project-badge">Generative AI · NLP</span>
+              <span class="project-num">06</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">AI Career &amp; Resume Copilot</h3>
+              <p class="project-summary">
+                Generative AI web tool that evaluates resumes against job descriptions, highlights skill gaps, and generates tailored technical interview practice questions.
+              </p>
+              <ul class="project-bullets">
+                <li>Structured prompt pipelines for ATS keyword alignment and actionable feedback.</li>
+                <li>Role-specific mock Q&amp;A generation for engineering interview preparation.</li>
+              </ul>
+            </div>
+            <div class="project-footer">
+              <div class="tech-stack">
+                <span>Generative AI</span>
+                <span>Prompt Engineering</span>
+                <span>Python</span>
+                <span>Web UI</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn-link project-detail-btn" type="button" data-project="resumeCopilot">
+                  Architecture &amp; Details →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 07. Gen AI: Multi-Agent Code Review Assistant -->
+          <article class="card project-card reveal" data-category="genai">
+            <div class="project-banner banner-genai">
+              <div class="project-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <span class="project-badge">Generative AI · Agents</span>
+              <span class="project-num">07</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Gen AI Code Reviewer &amp; Explainer</h3>
+              <p class="project-summary">
+                LLM-powered developer assistant that inspects Java and Python snippets to surface edge-case bugs, time/space complexity notes, and cleaner refactors.
+              </p>
+              <ul class="project-bullets">
+                <li>Automated complexity analysis and structured refactoring suggestions.</li>
+                <li>Supports step-by-step code walkthroughs for faster debugging.</li>
+              </ul>
+            </div>
+            <div class="project-footer">
+              <div class="tech-stack">
+                <span>Gen AI</span>
+                <span>LLMs</span>
+                <span>Python</span>
+                <span>Java</span>
+                <span>JavaScript</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn-link project-detail-btn" type="button" data-project="codeReviewer">
+                  Architecture &amp; Details →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 08. Gen AI: Smart Study Notes & Quiz Synthesizer -->
+          <article class="card project-card reveal" data-category="genai">
+            <div class="project-banner banner-genai">
+              <div class="project-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                </svg>
+              </div>
+              <span class="project-badge">Generative AI · EdTech</span>
+              <span class="project-num">08</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">AI Study Notes &amp; Flashcard Studio</h3>
+              <p class="project-summary">
+                Generative AI learning companion that converts long lecture notes and technical articles into concise summaries, key takeaways, and interactive flashcards.
+              </p>
+              <ul class="project-bullets">
+                <li>Schema-validated JSON outputs for clean flashcard and quiz rendering.</li>
+                <li>Built with a responsive web interface for rapid revision workflows.</li>
+              </ul>
+            </div>
+            <div class="project-footer">
+              <div class="tech-stack">
+                <span>Generative AI</span>
+                <span>Structured Output</span>
+                <span>HTML/CSS/JS</span>
+                <span>Python</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn-link project-detail-btn" type="button" data-project="studyStudio">
+                  Architecture &amp; Details →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 09. Employee Attrition Prediction System -->
+          <article class="card project-card reveal" data-category="ml-java">
+            <div class="project-banner banner-ml">
+              <div class="project-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="18" y1="20" x2="18" y2="10"></line>
+                  <line x1="12" y1="20" x2="12" y2="4"></line>
+                  <line x1="6" y1="20" x2="6" y2="14"></line>
+                </svg>
+              </div>
+              <span class="project-badge">Machine Learning · Flask</span>
+              <span class="project-num">09</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Employee Attrition Prediction System</h3>
+              <p class="project-summary">
+                End-to-end Machine Learning system predicting employee turnover from HR datasets using Logistic Regression, preprocessing pipelines, and Flask web deployment.
+              </p>
+              <ul class="project-bullets">
+                <li>Executed feature encoding, scaling, and classification model evaluation.</li>
+                <li>Deployed the best-performing model via a Flask web interface.</li>
+              </ul>
+            </div>
+            <div class="project-footer">
+              <div class="tech-stack">
+                <span>Python</span>
+                <span>Scikit-learn</span>
+                <span>TensorFlow</span>
+                <span>Flask</span>
+                <span>Pandas</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn-link project-detail-btn" type="button" data-project="attrition">
+                  Architecture &amp; Details →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 10. Java Quiz Game -->
+          <article class="card project-card reveal" data-category="ml-java">
+            <div class="project-banner banner-java">
+              <div class="project-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                  <path d="M9 9h6M9 13h6M9 17h3"></path>
+                </svg>
+              </div>
+              <span class="project-badge">Core Java · OOP</span>
+              <span class="project-num">10</span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Java Quiz Game</h3>
+              <p class="project-summary">
+                Console-based multiple-choice quiz engine developed in Core Java using Object-Oriented Programming principles and the Java Collections Framework.
+              </p>
+              <ul class="project-bullets">
+                <li>Structured question banks and session tracking with Java Collections.</li>
+                <li>Implemented automated score calculation and interactive quiz flow.</li>
+              </ul>
+            </div>
+            <div class="project-footer">
+              <div class="tech-stack">
+                <span>Core Java</span>
+                <span>Collections Framework</span>
+                <span>OOP</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn-link project-detail-btn" type="button" data-project="quiz">
+                  Architecture &amp; Details →
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">02 / Technical Matrix</span>
+          <h2 class="section-title">Skills &amp; Engineering Stack</h2>
+          <p class="section-subtitle">
+            Core capabilities across Full Stack Development, Generative AI, Computer Vision, and Data Structures &amp; Algorithms.
+          </p>
+        </div>
+
+        <div class="skills-grid-4">
+          <article class="card skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <h3>Full Stack &amp; App Dev</h3>
+            <p class="skill-summary">
+              Designing responsive user interfaces, Java Spring Boot backends, and everyday utility apps.
+            </p>
+            <div class="chip-list">
+              <span class="chip">Java Spring Boot</span>
+              <span class="chip">HTML5 / CSS3</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">Flask</span>
+              <span class="chip">DBMS</span>
+              <span class="chip">App Development</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l1.9 5.8H20l-4.9 3.6 1.9 5.8L12 14.6 7 18.2l1.9-5.8L4 8.8h6.1z"></path>
+              </svg>
+            </div>
+            <h3>Generative AI &amp; LLMs</h3>
+            <p class="skill-summary">
+              Building RAG assistants, structured prompt workflows, and LLM-powered productivity tools.
+            </p>
+            <div class="chip-list">
+              <span class="chip">Generative AI</span>
+              <span class="chip">LLMs &amp; RAG</span>
+              <span class="chip">Prompt Engineering</span>
+              <span class="chip">Embeddings</span>
+              <span class="chip">Python</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path>
+                <circle cx="12" cy="12" r="3"></circle>
+              </svg>
+            </div>
+            <h3>Deep Learning &amp; Vision</h3>
+            <p class="skill-summary">
+              Developing object detection, fog vision enhancement, and classical ML prediction pipelines.
+            </p>
+            <div class="chip-list">
+              <span class="chip">TensorFlow</span>
+              <span class="chip">Scikit-learn</span>
+              <span class="chip">Object Detection</span>
+              <span class="chip">Computer Vision</span>
+              <span class="chip">Pandas</span>
+            </div>
+          </article>
+
+          <article class="card skill-card reveal">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>Core Java &amp; DSA</h3>
+            <p class="skill-summary">
+              Strong algorithmic problem-solving discipline backed by over 1000 coding problems solved.
+            </p>
+            <div class="chip-list">
+              <span class="chip">Core Java</span>
+              <span class="chip">Collections Framework</span>
+              <span class="chip">OOP</span>
+              <span class="chip">DSA (1000+ Solved)</span>
+              <span class="chip">Problem Solving</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Objective Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">03 / Background</span>
+          <h2 class="section-title">About &amp; Education</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-card reveal">
+            <h3>Engineering Philosophy</h3>
+            <p>
+              Aspiring Software Engineer with a strong foundation in Java, Python, and Artificial Intelligence &amp; Machine Learning, seeking an opportunity to contribute to organizational success through problem-solving, continuous learning, and technical excellence.
+            </p>
+            <p>
+              With 1000+ Data Structures and Algorithms problems solved and 10 end-to-end projects across Java Full Stack, Generative AI, Deep Learning Object Detection, Smart Fog Vision, and the Twinkle Alarm App, I bridge strong algorithmic thinking with practical product execution.
+            </p>
+            <div class="focus-tags">
+              <span>1000+ DSA Solved</span>
+              <span>Java Full Stack</span>
+              <span>Generative AI</span>
+              <span>Computer Vision</span>
+            </div>
+          </div>
+
+          <div class="card education-card reveal">
+            <h3>Academic Timeline</h3>
+            <div class="timeline">
+              <article class="timeline-item">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="timeline-meta">
+                  <span class="timeline-period">2023 – Present</span>
+                  <span class="timeline-badge">8.2 CGPA</span>
+                </div>
+                <h4>United College of Engineering and Research</h4>
+                <p class="timeline-degree">
+                  Bachelor of Technology in Computer Science and Engineering (Specialization in Artificial Intelligence and Machine Learning)
+                </p>
+              </article>
+
+              <article class="timeline-item">
+                <div class="timeline-dot" aria-hidden="true"></div>
+                <div class="timeline-meta">
+                  <span class="timeline-period">2021 &amp; 2023</span>
+                  <span class="timeline-badge">CBSE</span>
+                </div>
+                <h4>St. Mary's Convent School</h4>
+                <ul class="school-scores">
+                  <li><strong>12th Standard (2023):</strong> 76.6%</li>
+                  <li><strong>10th Standard (2021):</strong> 83.6%</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">04 / Credentials</span>
+          <h2 class="section-title">Certifications</h2>
+        </div>
+
+        <div class="cert-grid">
+          <article class="card cert-card reveal">
+            <span class="cert-issuer">UCER</span>
+            <h3>Core Java with Collection Framework</h3>
+            <p>Core Java language mastery, OOP architecture, and Collection Framework data structures.</p>
+          </article>
+
+          <article class="card cert-card reveal">
+            <span class="cert-issuer">IBM</span>
+            <h3>Web Development</h3>
+            <p>Frontend fundamentals, responsive layout design, and interactive web engineering practices.</p>
+          </article>
+
+          <article class="card cert-card reveal">
+            <span class="cert-issuer">MNNIT</span>
+            <h3>Artificial Intelligence and Machine Learning</h3>
+            <p>Supervised learning, preprocessing pipelines, feature engineering, and model evaluation.</p>
+          </article>
+
+          <article class="card cert-card reveal">
+            <span class="cert-issuer">IBM</span>
+            <h3>Generative AI</h3>
+            <p>Foundational generative AI concepts, LLM capabilities, and applied Gen AI workflows.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">05 / Connect</span>
+          <h2 class="section-title">Let's Work Together</h2>
+          <p class="section-subtitle">
+            Open to Software Engineering, Full Stack, and AI/ML opportunities. Reach out directly by email, phone, or LinkedIn.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-cards">
+            <div class="card contact-item reveal">
+              <span class="contact-label">Email</span>
+              <a href="mailto:dwivedisakshids20@gmail.com" class="contact-value">
+                dwivedisakshids20@gmail.com
+              </a>
+              <button class="copy-btn" type="button" id="copyEmailBtn" data-copy="dwivedisakshids20@gmail.com">
+                Copy Email Address
+              </button>
+            </div>
+
+            <div class="card contact-item reveal">
+              <span class="contact-label">Phone</span>
+              <a href="tel:+918318866410" class="contact-value">+91 83188 66410</a>
+            </div>
+
+            <div class="card contact-item reveal">
+              <span class="contact-label">LinkedIn</span>
+              <a
+                href="https://www.linkedin.com/in/sakshi-dwivedi-511363303"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-value"
+              >
+                linkedin.com/in/sakshi-dwivedi-511363303 ↗
+              </a>
+            </div>
+
+            <div class="card contact-item reveal">
+              <span class="contact-label">GitHub</span>
+              <a
+                href="https://github.com/Sakshi-Dwivedi01"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-value"
+              >
+                github.com/Sakshi-Dwivedi01 ↗
+              </a>
+            </div>
+          </div>
+
+          <form class="card contact-form reveal" id="contactForm">
+            <h3>Send a Direct Note</h3>
+            <p class="form-note">
+              Opens your default email client pre-addressed to Sakshi Dwivedi.
+            </p>
+            <label for="senderName">Your Name</label>
+            <input type="text" id="senderName" name="name" placeholder="Recruiter or Hiring Manager" required />
+
+            <label for="senderSubject">Subject</label>
+            <input type="text" id="senderSubject" name="subject" placeholder="Software Engineering Opportunity" required />
+
+            <label for="senderMessage">Message</label>
+            <textarea id="senderMessage" name="message" rows="4" placeholder="Hi Sakshi, I reviewed your portfolio..." required></textarea>
+
+            <button type="submit" class="btn btn-primary full-width">
+              Open in Email App
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="currentYear"></span> Sakshi Dwivedi · Prayagraj, India</p>
+      <div class="footer-links">
+        <a href="https://github.com/Sakshi-Dwivedi01/SakshisPortofolio" target="_blank" rel="noopener noreferrer">SakshisPortofolio Repo</a>
+        <a href="https://www.linkedin.com/in/sakshi-dwivedi-511363303" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="#top" class="back-to-top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-backdrop" id="projectModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog card">
+      <div class="modal-header">
+        <span class="project-badge" id="modalBadge"></span>
+        <button class="modal-close" id="modalClose" type="button" aria-label="Close modal">✕</button>
+      </div>
+      <h3 id="modalTitle"></h3>
+      <p id="modalSummary" class="modal-summary"></p>
+      <h4>Key Implementation &amp; Engineering Highlights</h4>
+      <ul id="modalBullets" class="project-bullets"></ul>
+      <h4>Technologies &amp; Focus</h4>
+      <div id="modalTech" class="tech-stack"></div>
+      <div id="modalRepoWrap" class="modal-repo-wrap" hidden>
+        <a id="modalRepoLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+          View Source Repository ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
